@@ -28,6 +28,16 @@ const Navbar = () => {
     const mobileToggleClass = scrolled
         ? 'text-primary-950 hover:bg-primary-950/5'
         : 'text-white hover:bg-white/10';
+    const mobilePanelClass = scrolled
+        ? 'bg-white/98 backdrop-blur-md border-t border-primary-950/10'
+        : 'bg-primary-950/98 backdrop-blur-md border-t border-white/10';
+    const mobileLinkClass = scrolled
+        ? 'text-primary-950/85 hover:text-primary-950 hover:bg-primary-950/5'
+        : 'text-white/85 hover:text-secondary-400 hover:bg-white/5';
+    const mobilePhoneClass = scrolled
+        ? 'text-primary-950/90 hover:text-primary-950'
+        : 'text-secondary-400 hover:text-secondary-300';
+    const mobileDividerClass = scrolled ? 'border-primary-950/10' : 'border-white/10';
 
     useEffect(() => {
         const onScroll = () => setScrolled(window.scrollY > 60);
@@ -105,23 +115,23 @@ const Navbar = () => {
                 className={`lg:hidden overflow-hidden transition-all duration-400 ${menuOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0'
                     }`}
             >
-                <div className="bg-primary-950/98 backdrop-blur-md border-t border-white/10 px-4 pt-4 pb-6">
+                <div className={`${mobilePanelClass} px-4 pt-4 pb-6`}>
                     <ul className="space-y-1 mb-5">
                         {navLinks.map((l) => (
                             <li key={l.label}>
                                 <button
                                     onClick={() => scrollTo(l.href)}
-                                    className="block w-full text-left text-white/85 hover:text-secondary-400 hover:bg-white/5 py-3 px-3 rounded-lg text-base font-medium transition-all"
+                                    className={`block w-full text-left py-3 px-3 rounded-lg text-base font-medium transition-all ${mobileLinkClass}`}
                                 >
                                     {l.label}
                                 </button>
                             </li>
                         ))}
                     </ul>
-                    <div className="flex flex-col gap-3 pt-4 border-t border-white/10">
+                    <div className={`flex flex-col gap-3 pt-4 border-t ${mobileDividerClass}`}>
                         <a
                             href="tel:+916384444700"
-                            className="flex items-center gap-2 text-secondary-400 font-semibold py-2"
+                            className={`flex items-center gap-2 font-semibold py-2 transition-colors ${mobilePhoneClass}`}
                         >
                             <FiPhone className="w-4 h-4" />
                             +91 63844 44700
