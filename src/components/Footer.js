@@ -167,8 +167,7 @@ const Footer = () => {
                 {/* Bottom bar */}
                 <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
                     <p className="text-white/35 text-xs text-center sm:text-left">
-                        © {new Date().getFullYear()} Pressana Infra. All Rights Reserved.
-                        RERA & DTCP Approved Projects.
+                        © {new Date().getFullYear()} Pressana Infra - Developed by Subhin Krishna
                     </p>
                     <div className="flex items-center gap-5">
                         <button
