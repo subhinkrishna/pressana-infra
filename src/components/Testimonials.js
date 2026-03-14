@@ -74,7 +74,7 @@ const Testimonials = () => {
                     className={`text-center mb-16 transition-all duration-700 ${inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
                         }`}
                 >
-                    <span className="inline-block text-secondary-400 text-sm font-bold tracking-widest uppercase mb-3">
+                    <span className="inline-block text-gradient-secondary text-sm font-bold tracking-widest uppercase mb-3">
                         Customer Stories
                     </span>
                     <h2 className="font-serif font-bold text-primary-950 text-4xl md:text-5xl mb-4">
@@ -83,7 +83,7 @@ const Testimonials = () => {
                     <p className="text-primary-950/55 text-lg max-w-xl mx-auto">
                         Real words from real plot owners — across Coimbatore, Pollachi, and the globe.
                     </p>
-                    <div className="w-20 h-0.5 bg-secondary-400 mx-auto mt-6" />
+                    <div className="w-20 h-0.5 bg-gradient-secondary mx-auto mt-6" />
                 </div>
 
                 {/* Testimonials grid */}
@@ -113,7 +113,7 @@ const Testimonials = () => {
                                 </div>
                                 <div>
                                     <div className="font-semibold text-primary-950 text-sm">{t.name}</div>
-                                    <div className="text-secondary-400 text-xs font-medium">{t.role}</div>
+                                    <div className="text-gradient-secondary text-xs font-medium">{t.role}</div>
                                     <div className="flex items-center gap-1 text-primary-950/40 text-xs mt-0.5">
                                         <FiMapPin className="w-3 h-3" />
                                         {t.location}

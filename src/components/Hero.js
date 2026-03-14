@@ -32,7 +32,7 @@ const Hero = () => {
             <div className="absolute inset-0 bg-gradient-to-t from-primary-950 via-primary-950/20 to-transparent" />
 
             {/* Decorative gold line */}
-            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-secondary-400 to-transparent" />
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-secondary-400 to-secondary-500" />
 
             {/* Main content */}
             <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-20 w-full">
@@ -43,7 +43,7 @@ const Hero = () => {
                         {/* Eyebrow badge */}
                         <div className="inline-flex items-center gap-2 bg-secondary-400/15 border border-secondary-400/30 rounded-full px-5 py-2 mb-8 animate-fadeIn">
                             <MdVerified className="text-secondary-400 w-4 h-4 flex-shrink-0" />
-                            <span className="text-secondary-400 text-sm font-semibold tracking-wide">
+                            <span className="text-gradient-secondary text-sm font-semibold tracking-wide">
                                 31+ Years of Excellence · Kongu Nadu's Trusted Name
                             </span>
                         </div>
@@ -51,7 +51,7 @@ const Hero = () => {
                         {/* Headline */}
                         <h1 className="font-serif font-bold text-white leading-[1.1] mb-6 animate-slideUp">
                             <span className="block text-5xl sm:text-6xl lg:text-7xl">Secure Your</span>
-                            <span className="block text-5xl sm:text-6xl lg:text-7xl text-secondary-400 italic">
+                            <span className="block text-5xl sm:text-6xl lg:text-7xl text-gradient-secondary italic">
                                 Dream Plot
                             </span>
                             <span className="block text-4xl sm:text-5xl lg:text-6xl">in Coimbatore</span>
@@ -90,7 +90,7 @@ const Hero = () => {
                         >
                             <button
                                 onClick={() => scrollTo('#contact')}
-                                className="group flex items-center justify-center gap-3 bg-secondary-400 hover:bg-secondary-300 text-primary-950 font-bold text-base px-8 py-4 rounded-full transition-all duration-300 shadow-2xl shadow-secondary-400/30 hover:shadow-secondary-400/50 hover:scale-[1.03]"
+                                className="group flex items-center justify-center gap-3 bg-gradient-secondary hover:brightness-110 text-primary-950 font-bold text-base px-8 py-4 rounded-full transition-all duration-300 shadow-2xl shadow-secondary-400/30 hover:shadow-secondary-400/50 hover:scale-[1.03]"
                             >
                                 <FiCalendar className="w-5 h-5" />
                                 Book Free Site Visit
@@ -122,7 +122,7 @@ const Hero = () => {
                                     className="w-full h-full object-cover"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-primary-950/85 via-primary-950/10 to-transparent" />
-                                <span className="absolute top-4 left-4 bg-secondary-400 text-primary-950 text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wide">
+                                <span className="absolute top-4 left-4 bg-gradient-secondary text-primary-950 text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wide">
                                     Limited Plots
                                 </span>
                                 <span className="absolute top-4 right-4 bg-primary-950/80 border border-secondary-400/50 text-secondary-400 text-[10px] font-bold px-2.5 py-1 rounded-full">
@@ -135,7 +135,7 @@ const Hero = () => {
                                     </div>
                                     <div className="text-right">
                                         <p className="text-white/60 text-[11px]">Starting From</p>
-                                        <p className="text-secondary-400 font-bold text-lg">Premium Range</p>
+                                        <p className="text-gradient-secondary font-bold text-lg">Premium Range</p>
                                     </div>
                                 </div>
                             </div>
@@ -164,7 +164,7 @@ const Hero = () => {
                                 <div className="flex flex-col sm:flex-row gap-3">
                                     <button
                                         onClick={() => scrollTo('#projects')}
-                                        className="group flex-1 flex items-center justify-center gap-2 bg-secondary-400 hover:bg-secondary-300 text-primary-950 font-bold text-sm px-4 py-3 rounded-full transition-all duration-300"
+                                        className="group flex-1 flex items-center justify-center gap-2 bg-gradient-secondary hover:brightness-110 text-primary-950 font-bold text-sm px-4 py-3 rounded-full transition-all duration-300"
                                     >
                                         View All Projects
                                         <FiArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

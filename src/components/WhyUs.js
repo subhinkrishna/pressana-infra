@@ -52,7 +52,7 @@ const WhyUs = () => {
                     className={`text-center mb-16 transition-all duration-700 ${headerInView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
                         }`}
                 >
-                    <span className="inline-block text-secondary-400 text-sm font-bold tracking-widest uppercase mb-3">
+                    <span className="inline-block text-gradient-secondary text-sm font-bold tracking-widest uppercase mb-3">
                         Why Pressana Infra
                     </span>
                     <h2 className="font-serif font-bold text-primary-950 text-4xl md:text-5xl mb-4">
@@ -62,7 +62,7 @@ const WhyUs = () => {
                         We don't just sell plots — we deliver peace of mind, legal clarity, and
                         long-term value appreciation.
                     </p>
-                    <div className="w-20 h-0.5 bg-secondary-400 mx-auto mt-6" />
+                    <div className="w-20 h-0.5 bg-gradient-secondary mx-auto mt-6" />
                 </div>
 
                 {/* Process steps */}

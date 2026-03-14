@@ -48,7 +48,7 @@ const Contact = () => {
                     className={`text-center mb-14 transition-all duration-700 ${inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
                         }`}
                 >
-                    <span className="inline-block text-secondary-400 text-sm font-bold tracking-widest uppercase mb-3">
+                    <span className="inline-block text-gradient-secondary text-sm font-bold tracking-widest uppercase mb-3">
                         Get in Touch
                     </span>
                     <h2 className="font-serif font-bold text-primary-950 text-4xl md:text-5xl mb-4">
@@ -58,7 +58,7 @@ const Contact = () => {
                         Fill in the details below and our team will call you within 15 minutes to
                         schedule your personalised site visit.
                     </p>
-                    <div className="w-20 h-0.5 bg-secondary-400 mx-auto mt-6" />
+                    <div className="w-20 h-0.5 bg-gradient-secondary mx-auto mt-6" />
                 </div>
 
                 <div
@@ -173,7 +173,7 @@ const Contact = () => {
                                 <button
                                     type="submit"
                                     disabled={loading}
-                                    className="group w-full flex items-center justify-center gap-3 bg-secondary-400 hover:bg-secondary-300 disabled:opacity-70 text-primary-950 font-bold text-base py-4 rounded-xl transition-all duration-300 hover:scale-[1.02] shadow-xl shadow-secondary-400/20"
+                                    className="group w-full flex items-center justify-center gap-3 bg-gradient-secondary hover:brightness-110 disabled:opacity-70 text-primary-950 font-bold text-base py-4 rounded-xl transition-all duration-300 hover:scale-[1.02] shadow-xl shadow-secondary-400/20"
                                 >
                                     {loading ? (
                                         <span className="flex items-center gap-2">

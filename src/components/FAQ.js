@@ -40,8 +40,8 @@ const faqs = [
 const FAQItem = ({ faq, index, isOpen, toggle }) => (
     <div
         className={`border rounded-xl overflow-hidden transition-all duration-300 ${isOpen
-                ? 'border-secondary-400/40 bg-primary-950/5'
-                : 'border-primary-950/10 bg-white hover:border-secondary-400/20'
+            ? 'border-secondary-400/40 bg-primary-950/5'
+            : 'border-primary-950/10 bg-white hover:border-secondary-400/20'
             }`}
     >
         <button
@@ -79,7 +79,7 @@ const FAQ = () => {
                     className={`text-center mb-14 transition-all duration-700 ${inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
                         }`}
                 >
-                    <span className="inline-block text-secondary-400 text-sm font-bold tracking-widest uppercase mb-3">
+                    <span className="inline-block text-gradient-secondary text-sm font-bold tracking-widest uppercase mb-3">
                         FAQs
                     </span>
                     <h2 className="font-serif font-bold text-primary-950 text-4xl md:text-5xl mb-4">
@@ -89,7 +89,7 @@ const FAQ = () => {
                         Everything you need to know before buying your plot. Still have questions?
                         We're just a WhatsApp away.
                     </p>
-                    <div className="w-20 h-0.5 bg-secondary-400 mx-auto mt-6" />
+                    <div className="w-20 h-0.5 bg-gradient-secondary mx-auto mt-6" />
                 </div>
 
                 {/* Accordion */}

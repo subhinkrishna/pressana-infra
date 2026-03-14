@@ -47,7 +47,7 @@ const Stats = () => {
 
             <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-center mb-10 md:mb-12">
-                    <p className="text-secondary-400 text-xs md:text-sm font-bold uppercase tracking-[0.22em] mb-3">
+                    <p className="text-gradient-secondary text-xs md:text-sm font-bold uppercase tracking-[0.22em] mb-3">
                         Pressana by Numbers
                     </p>
                     <h2 className="font-serif text-white text-3xl md:text-4xl font-bold">
@@ -75,7 +75,7 @@ const Stats = () => {
                                     <CountUp target={s.value} suffix={s.suffix} inView={inView} />
                                 </div>
 
-                                <div className="text-secondary-400/90 text-[11px] font-semibold uppercase tracking-[0.16em] mb-2">
+                                <div className="text-gradient-secondary text-[11px] font-semibold uppercase tracking-[0.16em] mb-2">
                                     {s.label}
                                 </div>
 

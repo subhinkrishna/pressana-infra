@@ -21,7 +21,7 @@ const Navbar = () => {
         : 'bg-gradient-to-b from-black/50 to-transparent py-5';
     const navLinkClass = scrolled
         ? 'text-primary-950/80 hover:text-primary-950'
-        : 'text-white/85 hover:text-secondary-400';
+        : 'text-white/85 hover-text-gradient-secondary';
     const phoneClass = scrolled
         ? 'text-primary-950 hover:text-primary-900'
         : 'text-secondary-400 hover:text-secondary-300';
@@ -33,7 +33,7 @@ const Navbar = () => {
         : 'bg-primary-950/98 backdrop-blur-md border-t border-white/10';
     const mobileLinkClass = scrolled
         ? 'text-primary-950/85 hover:text-primary-950 hover:bg-primary-950/5'
-        : 'text-white/85 hover:text-secondary-400 hover:bg-white/5';
+        : 'text-white/85 hover-text-gradient-secondary hover:bg-white/5';
     const mobilePhoneClass = scrolled
         ? 'text-primary-950/90 hover:text-primary-950'
         : 'text-secondary-400 hover:text-secondary-300';
@@ -74,7 +74,7 @@ const Navbar = () => {
                                 className={`${navLinkClass} text-sm font-medium tracking-wide transition-colors duration-200 relative group`}
                             >
                                 {l.label}
-                                <span className={`absolute -bottom-0.5 left-0 w-0 h-px ${scrolled ? 'bg-primary-950' : 'bg-secondary-400'} group-hover:w-full transition-all duration-300`} />
+                                <span className={`absolute -bottom-0.5 left-0 w-0 h-px ${scrolled ? 'bg-primary-950' : 'bg-gradient-to-r from-secondary-400 to-secondary-500'} group-hover:w-full transition-all duration-300`} />
                             </button>
                         </li>
                     ))}
@@ -93,7 +93,7 @@ const Navbar = () => {
                         href="https://wa.me/916384444700?text=Hi%2C%20I%27m%20interested%20in%20Pressana%20Infra%20plots.%20Please%20share%20details."
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex items-center gap-2 bg-secondary-400 hover:bg-secondary-300 text-primary-950 font-bold text-sm px-5 py-2.5 rounded-full transition-all duration-300 shadow-lg shadow-secondary-400/25 hover:scale-105"
+                        className="flex items-center gap-2 bg-gradient-secondary hover:brightness-110 text-primary-950 font-bold text-sm px-5 py-2.5 rounded-full transition-all duration-300 shadow-lg shadow-secondary-400/25 hover:scale-105"
                     >
                         <FaWhatsapp className="w-4 h-4" />
                         WhatsApp
@@ -140,7 +140,7 @@ const Navbar = () => {
                             href="https://wa.me/916384444700?text=Hi%2C%20I%27m%20interested%20in%20Pressana%20Infra%20plots.%20Please%20share%20details."
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="flex items-center justify-center gap-2 bg-secondary-400 text-primary-950 font-bold py-3.5 rounded-full text-base"
+                            className="flex items-center justify-center gap-2 bg-gradient-secondary text-primary-950 font-bold py-3.5 rounded-full text-base"
                         >
                             <FaWhatsapp className="w-5 h-5" />
                             WhatsApp Us Now

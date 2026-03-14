@@ -30,7 +30,7 @@ const Footer = () => {
     return (
         <footer className="bg-primary-950">
             {/* Gold top accent */}
-            <div className="h-0.5 bg-gradient-to-r from-transparent via-secondary-400 to-transparent" />
+            <div className="h-0.5 bg-gradient-to-r from-transparent via-secondary-400 to-secondary-500" />
 
             {/* Main footer body */}
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-10">
@@ -96,7 +96,7 @@ const Footer = () => {
                                 <li key={l.label}>
                                     <button
                                         onClick={() => scrollTo(l.href)}
-                                        className="text-white/50 hover:text-secondary-400 text-sm transition-colors duration-200 text-left"
+                                        className="text-white/50 hover-text-gradient-secondary text-sm transition-colors duration-200 text-left"
                                     >
                                         {l.label}
                                     </button>
@@ -115,7 +115,7 @@ const Footer = () => {
                                 <li key={p.label}>
                                     <button
                                         onClick={() => scrollTo(p.href)}
-                                        className="text-white/50 hover:text-secondary-400 text-sm transition-colors duration-200 text-left"
+                                        className="text-white/50 hover-text-gradient-secondary text-sm transition-colors duration-200 text-left"
                                     >
                                         {p.label}
                                     </button>
@@ -156,7 +156,7 @@ const Footer = () => {
                             href="https://wa.me/916384444700?text=Hi%2C%20I%27m%20interested%20in%20Pressana%20Infra%20plots."
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="mt-6 flex items-center justify-center gap-2 bg-secondary-400 hover:bg-secondary-300 text-primary-950 font-bold text-sm py-3 rounded-full transition-all duration-300 hover:scale-[1.03]"
+                            className="mt-6 flex items-center justify-center gap-2 bg-gradient-secondary hover:brightness-110 text-primary-950 font-bold text-sm py-3 rounded-full transition-all duration-300 hover:scale-[1.03]"
                         >
                             <FaWhatsapp className="w-4 h-4" />
                             WhatsApp for Enquiry
@@ -167,18 +167,19 @@ const Footer = () => {
                 {/* Bottom bar */}
                 <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
                     <p className="text-white/35 text-xs text-center sm:text-left">
-                        © {new Date().getFullYear()} Pressana Infra - Developed by Subhin Krishna
+                        © {new Date().getFullYear()} Pressana Infra. All Rights Reserved.
+                        RERA & DTCP Approved Projects.
                     </p>
                     <div className="flex items-center gap-5">
                         <button
                             onClick={() => scrollTo('#hero')}
-                            className="text-white/35 hover:text-secondary-400 text-xs transition-colors"
+                            className="text-white/35 hover-text-gradient-secondary text-xs transition-colors"
                         >
                             Privacy Policy
                         </button>
                         <button
                             onClick={() => scrollTo('#hero')}
-                            className="text-white/35 hover:text-secondary-400 text-xs transition-colors"
+                            className="text-white/35 hover-text-gradient-secondary text-xs transition-colors"
                         >
                             Terms & Conditions
                         </button>

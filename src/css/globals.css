@@ -32,3 +32,17 @@
         background: #dfbf65;
     }
 }
+
+@layer utilities {
+    .text-gradient-secondary {
+        @apply bg-gradient-to-r from-secondary-400 to-secondary-500 bg-clip-text text-transparent;
+    }
+
+    .bg-gradient-secondary {
+        @apply bg-gradient-to-r from-secondary-400 to-secondary-500;
+    }
+
+    .hover-text-gradient-secondary:hover {
+        @apply bg-gradient-to-r from-secondary-400 to-secondary-500 bg-clip-text text-transparent;
+    }
+}

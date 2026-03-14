@@ -25,7 +25,7 @@ const Location = () => {
                     className={`text-center mb-14 transition-all duration-700 ${inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
                         }`}
                 >
-                    <span className="inline-block text-secondary-400 text-sm font-bold tracking-widest uppercase mb-3">
+                    <span className="inline-block text-gradient-secondary text-sm font-bold tracking-widest uppercase mb-3">
                         Location Advantage
                     </span>
                     <h2 className="font-serif font-bold text-white text-4xl md:text-5xl mb-4">
@@ -35,7 +35,7 @@ const Location = () => {
                         Our projects are placed at the growth epicentre of Coimbatore and Pollachi —
                         connected to everything that matters.
                     </p>
-                    <div className="w-20 h-0.5 bg-secondary-400 mx-auto mt-6" />
+                    <div className="w-20 h-0.5 bg-gradient-secondary mx-auto mt-6" />
                 </div>
 
                 <div

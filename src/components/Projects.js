@@ -26,7 +26,7 @@ const projects = [
         location: 'Pollachi, Coimbatore District',
         image: grandVistaImg,
         badge: 'Limited Plots',
-        badgeColor: 'bg-secondary-400',
+        badgeColor: 'bg-gradient-secondary',
         area: 'Premium Layout',
         units: 'Villa Plots',
         size: 'Customisable',
@@ -40,7 +40,7 @@ const projects = [
         location: 'Nanjundapuram, Coimbatore',
         image: 'https://pressanainfra.com/wp-content/uploads/2025/10/500x500-px-Nanjundapuram-Website-Banner-2.jpg',
         badge: 'New Launch',
-        badgeColor: 'bg-secondary-400',
+        badgeColor: 'bg-gradient-secondary',
         area: 'Prime Layout',
         units: 'Residential Plots',
         size: 'Multiple Sizes',
@@ -62,7 +62,7 @@ const Projects = () => {
                     className={`text-center mb-16 transition-all duration-700 ${inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
                         }`}
                 >
-                    <span className="inline-block text-secondary-400 text-sm font-bold tracking-widest uppercase mb-3">
+                    <span className="inline-block text-gradient-secondary text-sm font-bold tracking-widest uppercase mb-3">
                         Our Ventures
                     </span>
                     <h2 className="font-serif font-bold text-white text-4xl md:text-5xl mb-4">
@@ -72,7 +72,7 @@ const Projects = () => {
                         Every plot is a promise — legally sound, strategically located, and built
                         for tomorrow's value.
                     </p>
-                    <div className="w-20 h-0.5 bg-secondary-400 mx-auto mt-6" />
+                    <div className="w-20 h-0.5 bg-gradient-secondary mx-auto mt-6" />
                 </div>
 
                 {/* Cards grid */}
@@ -123,7 +123,7 @@ const Projects = () => {
                             {/* Body */}
                             <div className="p-6">
                                 <h3 className="font-serif font-bold text-white text-2xl mb-1">{p.name}</h3>
-                                <p className="text-secondary-400 text-sm font-medium mb-4">{p.tagline}</p>
+                                <p className="text-gradient-secondary text-sm font-medium mb-4">{p.tagline}</p>
 
                                 {/* Plot specs */}
                                 <div className="grid grid-cols-3 gap-3 mb-5 p-3 bg-white/5 rounded-xl">

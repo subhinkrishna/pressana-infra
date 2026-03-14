@@ -28,12 +28,12 @@ const NRI = () => {
                         className={`transition-all duration-800 ${inView ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-12'
                             }`}
                     >
-                        <span className="inline-block text-secondary-400 text-sm font-bold tracking-widest uppercase mb-4">
+                        <span className="inline-block text-gradient-secondary text-sm font-bold tracking-widest uppercase mb-4">
                             NRI Services
                         </span>
                         <h2 className="font-serif font-bold text-white text-4xl md:text-5xl leading-tight mb-6">
                             Invest in India
-                            <span className="block text-secondary-400 italic">From Anywhere</span>
+                            <span className="block text-gradient-secondary italic">From Anywhere</span>
                             in the World
                         </h2>
                         <p className="text-white/65 text-lg leading-relaxed mb-8">
@@ -46,7 +46,7 @@ const NRI = () => {
                                 href="https://wa.me/916384444700?text=Hi%2C%20I%27m%20an%20NRI%20interested%20in%20investing%20in%20Pressana%20Infra%20plots.%20Please%20share%20details."
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="group inline-flex items-center justify-center gap-3 bg-secondary-400 hover:bg-secondary-300 text-primary-950 font-bold px-8 py-4 rounded-full transition-all duration-300 hover:scale-[1.03] shadow-xl shadow-secondary-400/20"
+                                className="group inline-flex items-center justify-center gap-3 bg-gradient-secondary hover:brightness-110 text-primary-950 font-bold px-8 py-4 rounded-full transition-all duration-300 hover:scale-[1.03] shadow-xl shadow-secondary-400/20"
                             >
                                 NRI Enquiry
                                 <FiArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
