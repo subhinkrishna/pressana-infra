@@ -16,7 +16,7 @@ const NRI = () => {
     const [ref, inView] = useInView();
 
     return (
-        <section id="nri" className="bg-primary-950 py-20 md:py-28">
+        <section id="nri" className="bg-primary-950 py-20 md:py-28 overflow-hidden">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div
                     ref={ref}

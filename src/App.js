@@ -14,7 +14,7 @@ import { FaWhatsapp } from 'react-icons/fa';
 
 function App() {
   return (
-    <div className="font-sans bg-primary-950 antialiased">
+    <div className="font-sans bg-primary-950 antialiased overflow-x-hidden">
       <Navbar />
       <Hero />
       <Stats />
@@ -33,7 +33,7 @@ function App() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="WhatsApp"
-        className="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] hover:bg-[#1ebe5e] rounded-full flex items-center justify-center shadow-2xl shadow-green-500/40 hover:scale-110 transition-all duration-300 animate-float"
+        className="fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-50 w-14 h-14 bg-[#25D366] hover:bg-[#1ebe5e] rounded-full flex items-center justify-center shadow-2xl shadow-green-500/40 sm:hover:scale-110 transition-all duration-300 animate-float"
       >
         <FaWhatsapp className="w-7 h-7 text-white" />
       </a>
